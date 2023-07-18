@@ -1,0 +1,1 @@
+>  GOPROXY=proxy.golang.org go list -m github.com/sunglim/go-korea-stock-code@v0.1.1
